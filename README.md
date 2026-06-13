@@ -1,5 +1,8 @@
 # 💫 About Me:
-I am a software engineer 
+I’ve always been fascinated by how things work—a curiosity that led me to developing full-scale software solutions.
+Today, as a Software Developer, I focus on creating tools that make life easier. Whether it’s architecting a backend system or fine-tuning a responsive UI, I believe that great software is born at the intersection of logic and empathy.
+I have experience working across the full development lifecycle, from initial ideation to deployment and maintenance. My goal is always the same: to deliver high-quality code that provides genuine value to the user.
+Tech Toolkit: C,C++,C#,Java, JavaScript,HTML,CSS,SQL,PHP, Python,MongoDb, Django Db,Note.js,React.js,Nextjs,Typescript,React
 
 
 ## 🌐 Socials:
